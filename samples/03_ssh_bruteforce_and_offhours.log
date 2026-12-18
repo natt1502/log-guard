@@ -1,0 +1,39 @@
+Dec  6 02:10:00 prod-web-01 sshd[2400]: Invalid user admin from 203.0.113.77 port 51000
+Dec  6 02:10:00 prod-web-01 sshd[2400]: Failed password for invalid user admin from 203.0.113.77 port 51000 ssh2
+Dec  6 02:10:04 prod-web-01 sshd[2401]: Invalid user ubuntu from 203.0.113.77 port 51001
+Dec  6 02:10:04 prod-web-01 sshd[2401]: Failed password for invalid user ubuntu from 203.0.113.77 port 51001 ssh2
+Dec  6 02:10:08 prod-web-01 sshd[2402]: Invalid user deploy from 203.0.113.77 port 51002
+Dec  6 02:10:08 prod-web-01 sshd[2402]: Failed password for invalid user deploy from 203.0.113.77 port 51002 ssh2
+Dec  6 02:10:12 prod-web-01 sshd[2403]: Invalid user postgres from 203.0.113.77 port 51003
+Dec  6 02:10:12 prod-web-01 sshd[2403]: Failed password for invalid user postgres from 203.0.113.77 port 51003 ssh2
+Dec  6 02:10:16 prod-web-01 sshd[2404]: Invalid user test from 203.0.113.77 port 51004
+Dec  6 02:10:16 prod-web-01 sshd[2404]: Failed password for invalid user test from 203.0.113.77 port 51004 ssh2
+Dec  6 02:10:20 prod-web-01 sshd[2405]: Invalid user oracle from 203.0.113.77 port 51005
+Dec  6 02:10:20 prod-web-01 sshd[2405]: Failed password for invalid user oracle from 203.0.113.77 port 51005 ssh2
+Dec  6 02:10:24 prod-web-01 sshd[2406]: Invalid user git from 203.0.113.77 port 51006
+Dec  6 02:10:24 prod-web-01 sshd[2406]: Failed password for invalid user git from 203.0.113.77 port 51006 ssh2
+Dec  6 02:10:28 prod-web-01 sshd[2407]: Invalid user www-data from 203.0.113.77 port 51007
+Dec  6 02:10:28 prod-web-01 sshd[2407]: Failed password for invalid user www-data from 203.0.113.77 port 51007 ssh2
+Dec  6 02:10:32 prod-web-01 sshd[2408]: Invalid user admin from 203.0.113.77 port 51008
+Dec  6 02:10:32 prod-web-01 sshd[2408]: Failed password for invalid user admin from 203.0.113.77 port 51008 ssh2
+Dec  6 02:10:36 prod-web-01 sshd[2409]: Invalid user ubuntu from 203.0.113.77 port 51009
+Dec  6 02:10:36 prod-web-01 sshd[2409]: Failed password for invalid user ubuntu from 203.0.113.77 port 51009 ssh2
+Dec  6 02:10:40 prod-web-01 sshd[2410]: Invalid user deploy from 203.0.113.77 port 51010
+Dec  6 02:10:40 prod-web-01 sshd[2410]: Failed password for invalid user deploy from 203.0.113.77 port 51010 ssh2
+Dec  6 02:10:44 prod-web-01 sshd[2411]: Invalid user postgres from 203.0.113.77 port 51011
+Dec  6 02:10:44 prod-web-01 sshd[2411]: Failed password for invalid user postgres from 203.0.113.77 port 51011 ssh2
+Dec  6 02:10:48 prod-web-01 sshd[2412]: Failed password for root from 203.0.113.77 port 51012 ssh2
+Dec  6 02:10:52 prod-web-01 sshd[2413]: Failed password for root from 203.0.113.77 port 51013 ssh2
+Dec  6 02:10:56 prod-web-01 sshd[2414]: Failed password for root from 203.0.113.77 port 51014 ssh2
+Dec  6 02:11:00 prod-web-01 sshd[2415]: Failed password for root from 203.0.113.77 port 51015 ssh2
+Dec  6 02:13:00 prod-web-01 sshd[2500]: Failed password for ops from 198.51.100.24 port 49200 ssh2
+Dec  6 02:13:06 prod-web-01 sshd[2501]: Failed password for ops from 198.51.100.24 port 49201 ssh2
+Dec  6 02:13:12 prod-web-01 sshd[2502]: Failed password for ops from 198.51.100.24 port 49202 ssh2
+Dec  6 02:13:18 prod-web-01 sshd[2503]: Failed password for ops from 198.51.100.24 port 49203 ssh2
+Dec  6 02:13:24 prod-web-01 sshd[2504]: Failed password for ops from 198.51.100.24 port 49204 ssh2
+Dec  6 02:13:30 prod-web-01 sshd[2505]: Failed password for ops from 198.51.100.24 port 49205 ssh2
+Dec  6 02:13:36 prod-web-01 sshd[2506]: Failed password for ops from 198.51.100.24 port 49206 ssh2
+Dec  6 02:14:09 prod-web-01 sshd[2520]: Accepted password for ops from 198.51.100.24 port 49210 ssh2
+Dec  6 02:14:09 prod-web-01 sshd[2520]: pam_unix(sshd:session): session opened for user ops(uid=1002) by (uid=0)
+Dec  6 09:30:00 prod-web-01 sshd[3100]: Accepted publickey for devops from 10.10.1.15 port 58220 ssh2: ED25519 SHA256:demoKey123
+Dec  6 09:30:12 prod-web-01 sudo:   devops : TTY=pts/0 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
